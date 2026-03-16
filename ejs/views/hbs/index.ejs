@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title><%= title %></title>
+    <link rel='stylesheet' href='/stylesheets/hbs/style.css' />
+  </head>
+  <body>
+    <header>
+      <h1><%= title %> - HBS Engine</h1>
+      <nav>
+        <a href="/ejs">EJS</a>
+        <a href="/hbs">HBS</a>
+        <a href="/pug">Pug</a>
+        <a href="/hbs/about">About</a>
+        <a href="/hbs/sub1">Sub1</a>
+        <a href="/hbs/sub2">Sub2</a>
+      </nav>
+    </header>
+    <main>
+      <h2>Welcome to <%= title %></h2>
+      <p>This is a demo of the Handlebars view engine in Express.js.</p>
+      <p>Handlebars provides logic-less templating with helpers.</p>
+    </main>
+  </body>
+</html>

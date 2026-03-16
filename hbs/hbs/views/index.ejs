@@ -5,7 +5,17 @@
     <link rel='stylesheet' href='/stylesheets/style.css' />
   </head>
   <body>
-    <h1><%= title %></h1>
-    <p>Welcome to <%= title %></p>
+    <header>
+      <h1><%= title %> - HBS Engine</h1>
+      <nav>
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+      </nav>
+    </header>
+    <main>
+      <h2>Welcome to <%= title %></h2>
+      <p>This is a demo of the Handlebars view engine in Express.js.</p>
+      <p>Handlebars provides logic-less templating with helpers.</p>
+    </main>
   </body>
 </html>
